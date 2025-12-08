@@ -1,0 +1,101 @@
+{
+  "dynamodb": {
+    "registro_sensor_valor_mayor_20": [
+      {
+        "valor": 45.2,
+        "unidad": "C",
+        "id_sensor": 2.0,
+        "fecha": "2025-12-08T18:05:26.201352"
+      },
+      {
+        "valor": 23.5,
+        "unidad": "C",
+        "id_sensor": 1.0,
+        "fecha": "2025-12-08T18:05:26.084353"
+      }
+    ],
+    "alertas_prioridad_alta": [
+      {
+        "prioridad": "Alta",
+        "id_alerta": "d406f175-b2e6-42b8-890f-fa76673438d1",
+        "mensaje": "Alerta de temperatura alta",
+        "fecha": "2025-12-08T18:05:26.429054"
+      },
+      {
+        "prioridad": "Alta",
+        "id_alerta": "6f779d33-8a92-43b9-a1bf-cbf199e02ab4",
+        "mensaje": "Alerta de intrusión detectada",
+        "fecha": "2025-12-08T18:05:26.659136"
+      }
+    ],
+    "reportes_prioridad_alta_zona_ge_2": [],
+    "partiql_registro_sensor_id_1": [
+      {
+        "valor": {
+          "N": "23.5"
+        },
+        "unidad": {
+          "S": "C"
+        },
+        "id_sensor": {
+          "N": "1"
+        },
+        "fecha": {
+          "S": "2025-12-08T18:05:26.084353"
+        }
+      }
+    ]
+  },
+  "rds": {
+    "sensores_activos": [
+      {
+        "id": 1,
+        "id_zona": 1,
+        "tipo": "Temperatura",
+        "ubicacion": "Edificio A",
+        "modelo": "TX-100",
+        "estado": "Activo"
+      },
+      {
+        "id": 2,
+        "id_zona": 2,
+        "tipo": "Humedad",
+        "ubicacion": "Plaza Mayor",
+        "modelo": "HX-22",
+        "estado": "Activo"
+      }
+    ],
+    "informes_clima": [
+      {
+        "id": 1,
+        "titulo": "Informe clima",
+        "descripcion": "Reporte de temperatura mensual",
+        "fecha": "2025-12-08T17:51:49",
+        "tipo": "clima",
+        "indicador": "Temperatura media"
+      },
+      {
+        "id": 2,
+        "titulo": "Informe humedad",
+        "descripcion": "Reporte de humedad",
+        "fecha": "2025-12-08T17:51:49",
+        "tipo": "clima",
+        "indicador": "Humedad ambiente"
+      }
+    ],
+    "zonas_con_sensores": [
+      {
+        "id": 1,
+        "nombre": "Zona Norte",
+        "categoria": "Residencial",
+        "coordenadas": "40.123,-3.554"
+      },
+      {
+        "id": 2,
+        "nombre": "Zona Centro",
+        "categoria": "Comercial",
+        "coordenadas": "40.415,-3.707"
+      }
+    ]
+  }
+}
